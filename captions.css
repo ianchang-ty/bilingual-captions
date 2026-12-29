@@ -1,0 +1,49 @@
+#personal-caption-switch {
+  position: absolute;
+  top: 12%;
+  right: 16px;
+  z-index: 65;
+  max-width: 85%;
+  padding: 6px 12px;
+  border: 1px solid #ffffff77;
+  border-radius: 6px;
+  background: #192321ed;
+  color: white;
+  cursor: pointer;
+  font: 500 14px/1.5 system-ui, sans-serif;
+}
+.ytp-autohide #personal-caption-switch[data-running="true"]:not(:focus-visible) {
+  opacity: 0;
+}
+#movie_player.personal-caption-active .ytp-caption-window-container {
+  opacity: 0 !important;
+}
+#personal-caption-box {
+  position: absolute;
+  z-index: 60;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 92%;
+  bottom: max(40px, 4%);
+  box-sizing: border-box;
+  padding: .38em .65em .45em;
+  border-radius: .65em;
+  background: rgb(0 0 0 / 70%);
+  color: #fff;
+  font: 800 var(--personal-caption-size, 26px)/1.22 PersonalNunito, Nunito, "Segoe UI", sans-serif;
+  text-shadow: 0 1px 3px #000b;
+  overflow-wrap: anywhere;
+  text-align: center;
+  pointer-events: none;
+}
+#personal-caption-box[hidden] { display: none !important; }
+#personal-caption-source .current {
+  text-decoration: underline solid #bc83fb .09em;
+  text-underline-offset: .19em;
+}
+#personal-caption-line {
+  margin-top: .4em;
+  color: #dfdfdf;
+  font: 400 .6em/1.4 "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+}

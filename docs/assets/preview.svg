@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" width="880" height="495" role="img" aria-label="YouTube 播放器双语字幕界面示意图">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121820"/>
+      <stop offset="55%" stop-color="#1a232e"/>
+      <stop offset="100%" stop-color="#10151c"/>
+    </linearGradient>
+    <linearGradient id="stageCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#233040" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#18222d" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer canvas -->
+  <rect width="880" height="495" fill="#0b0e13"/>
+
+  <!-- Video player frame -->
+  <rect x="20" y="18" width="840" height="459" rx="12" fill="url(#bgGrad)" stroke="#2a3441" stroke-width="1"/>
+
+  <!-- Muted background presentation graphics inside video -->
+  <rect x="96" y="72" width="440" height="232" rx="10" fill="url(#stageCard)" stroke="#334357" stroke-opacity="0.45"/>
+  <rect x="124" y="102" width="168" height="14" rx="4" fill="#4c627d" fill-opacity="0.45"/>
+  <rect x="124" y="132" width="340" height="10" rx="3" fill="#3b4d63" fill-opacity="0.42"/>
+  <rect x="124" y="152" width="306" height="10" rx="3" fill="#3b4d63" fill-opacity="0.38"/>
+  <rect x="124" y="172" width="324" height="10" rx="3" fill="#3b4d63" fill-opacity="0.34"/>
+  <rect x="124" y="210" width="116" height="62" rx="6" fill="#2b3a4c" fill-opacity="0.45" stroke="#485e78" stroke-opacity="0.35"/>
+  <rect x="256" y="210" width="116" height="62" rx="6" fill="#2b3a4c" fill-opacity="0.45" stroke="#485e78" stroke-opacity="0.35"/>
+  <rect x="388" y="210" width="116" height="62" rx="6" fill="#2b3a4c" fill-opacity="0.45" stroke="#485e78" stroke-opacity="0.35"/>
+
+  <circle cx="670" cy="196" r="64" fill="#243140" fill-opacity="0.55" stroke="#3c4f66" stroke-opacity="0.4"/>
+  <circle cx="670" cy="176" r="20" fill="#3a4c61" fill-opacity="0.6"/>
+  <path d="M634 236 C638 210, 702 210, 706 236" fill="#3a4c61" fill-opacity="0.6"/>
+
+  <!-- Top-right toggle button (#personal-caption-switch) -->
+  <rect x="752" y="73" width="92" height="34" rx="6" fill="#192321" fill-opacity="0.93" stroke="#ffffff" stroke-opacity="0.47" stroke-width="1"/>
+  <text x="798" y="95" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500">关闭双语</text>
+
+  <!-- Bilingual subtitle box (#personal-caption-box) -->
+  <rect x="142" y="340" width="596" height="86" rx="15" fill="#000000" fill-opacity="0.70"/>
+
+  <!-- English source line (#personal-caption-source) with word-level underline (#bc83fb) -->
+  <text x="401" y="376" text-anchor="end" fill="#ffffff" font-family="Nunito, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">Captions translate</text>
+  <text x="440" y="376" text-anchor="middle" fill="#ffffff" font-family="Nunito, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">locally</text>
+  <line x1="406" y1="382" x2="474" y2="382" stroke="#bc83fb" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="479" y="376" text-anchor="start" fill="#ffffff" font-family="Nunito, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">inside the browser.</text>
+
+  <!-- Chinese translation line (#personal-caption-line) -->
+  <text x="440" y="409" text-anchor="middle" fill="#dfdfdf" font-family="'Songti SC', SimSun, 'Noto Serif CJK SC', serif" font-size="14.5" font-weight="400">字幕在浏览器本地完成翻译，英文与中文同框同步显示。</text>
+
+  <!-- Player bottom control bar -->
+  <rect x="36" y="443" width="808" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="36" y="443" width="318" height="3" rx="1.5" fill="#e53935"/>
+  <circle cx="354" cy="444.5" r="5" fill="#e53935"/>
+
+  <polygon points="44,456 44,468 54,462" fill="#d0d7de" fill-opacity="0.85"/>
+  <text x="68" y="466" fill="#bac4cf" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">04:18 / 12:40</text>
+
+  <!-- Active CC badge -->
+  <rect x="786" y="453" width="28" height="17" rx="3" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.35"/>
+  <text x="800" y="465" text-anchor="middle" fill="#ffffff" font-family="system-ui, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700">CC</text>
+  <rect x="789" y="472" width="22" height="2" rx="1" fill="#e53935"/>
+</svg>

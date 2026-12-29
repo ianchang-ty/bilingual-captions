@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "我的双语字幕",
+  "version": "0.2.1",
+  "icons": {
+    "16": "icons/cat-16.png",
+    "24": "icons/cat-24.png",
+    "32": "icons/cat-32.png",
+    "48": "icons/cat-48.png",
+    "128": "icons/cat-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/cat-16.png",
+      "24": "icons/cat-24.png",
+      "32": "icons/cat-32.png"
+    }
+  },
+  "description": "在 YouTube 播放器中保留英文 CC，并用 Chrome 本地翻译显示中文字幕。",
+  "minimum_chrome_version": "138",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["track.js", "captions.js"],
+    "css": ["captions.css"],
+    "run_at": "document_idle"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["Nunito.ttf"],
+    "matches": ["https://www.youtube.com/*"]
+  }]
+}

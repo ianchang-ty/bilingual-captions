@@ -1,0 +1,19 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and packaging outputs
+dist/
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
